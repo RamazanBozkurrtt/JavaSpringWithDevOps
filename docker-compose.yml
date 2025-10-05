@@ -45,18 +45,6 @@ services:
     volumes:
       - rabbitmq_data:/var/lib/rabbitmq
 
-  springboot-app:
-    build: .
-    container_name: springboot-app
-    ports:
-      - "9090:9090"
-    depends_on:
-      - postgres
-      - elasticsearch
-      - rabbitmq
-    volumes:
-      - .:/app
-
 volumes:
   postgres-data:
   elastic-data:
