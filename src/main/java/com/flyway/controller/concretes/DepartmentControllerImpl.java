@@ -18,7 +18,7 @@ import com.flyway.service.concretes.DepartmentServiceImpl;
 import jakarta.validation.Valid;
 
 @RestController
-@RequestMapping(path = "/rest/api/department")
+@RequestMapping(path = "rest/api/department")
 public class DepartmentControllerImpl extends RestBaseController implements IDepartmentControllerImpl{
 	
 	private final DepartmentServiceImpl departmentService;
@@ -42,8 +42,8 @@ public class DepartmentControllerImpl extends RestBaseController implements IDep
 
 	@Override
 	@PostMapping("/addDepartment")
-	public RootEntity<DepartmentDto> addDepartment(@RequestBody(required = true) @Valid DepartmentDtoUI DtoUI) {
-		return ok(departmentService.addDepartment(DtoUI));
+	public RootEntity<DepartmentDto> addDepartment(@RequestBody(required = true) DepartmentDtoUI departmentDtoUI) {
+		return ok(departmentService.addDepartment(departmentDtoUI));
 	}
 
 }

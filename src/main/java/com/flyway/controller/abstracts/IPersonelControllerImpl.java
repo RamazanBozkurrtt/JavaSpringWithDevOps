@@ -5,6 +5,7 @@ import java.util.List;
 import com.flyway.dto.UI.PersonelDtoUI;
 import com.flyway.dto.dtos.PersonelDto;
 import com.flyway.models.RootEntity;
+import com.flyway.models.elasticSearch.PersonelDocument;
 
 public interface IPersonelControllerImpl {
 	
@@ -15,6 +16,8 @@ public interface IPersonelControllerImpl {
 	RootEntity<PersonelDto> addPersonel(PersonelDtoUI DtoUI);
 	
 	RootEntity<List<PersonelDto>> getPersonelsByDepartmentId(Long id);
+	
+	RootEntity<List<PersonelDocument>> searchPersonel(String name);
 	
 	
 

@@ -1,6 +1,5 @@
 package com.flyway.dto.dtos;
 
-import com.flyway.models.Department;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -21,6 +20,6 @@ public class PersonelDto {
 	
 	private String email;
 	
-	private Department department;
+	private DepartmentDto department;
 
 }
